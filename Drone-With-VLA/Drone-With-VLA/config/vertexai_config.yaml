@@ -1,0 +1,9 @@
+# Google Vertex AI 설정
+# 실제 값으로 교체 후 사용하세요
+# 이 파일은 git에 올려도 되지만, service account key JSON은 절대 올리지 마세요
+
+project: "your-gcp-project-id"       # GCP 프로젝트 ID
+location: "us-central1"               # Vertex AI 리전
+model: "gemini-2.5-flash"             # 사용할 LLM 모델
+temperature: 0.0                       # 일관된 출력을 위해 0.0 고정
+max_output_tokens: 1024
